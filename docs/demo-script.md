@@ -1,8 +1,8 @@
 # Demo script, under 2 minutes, real UI leading
 
-Winners pattern: personal story first, one complete loop with a
-payoff, countable proof, limits up front. No generated-looking
-rainbow screens. Real table, real baseplate, real hands.
+Personal story first, one complete loop with a payoff,
+countable proof, limits up front. Real table, real baseplate,
+real hands.
 
 - 0:00 Maker note over the table: simplest building blocks,
   hands free, feels good. One breath, John's voice.

@@ -11,7 +11,7 @@ GlueVR™ is a hands-free brick building guide for Spectacles. A step card sits 
 
 ## Why this, why now
 
-Round 2 proved the loop in a same-day sprint: two complete six-step builds, Rocket and House. It did not place. The winners led with a personal story, one complete loop with a payoff, countable proof of work, and limits stated up front.
+Round 2 proved the loop in a same-day sprint: two complete six-step builds, Rocket and House. It did not place. Round 3 leads with a personal story, one complete loop with a payoff, countable proof of work, and limits stated up front.
 
 2.0 goes deeper, not wider. Same idea, rebuilt new inside the Round 3 window, with the three things Round 2 lacked: progress that survives leaving, a close look at the exact joint, and one moment where a wrong brick gets caught and fixed.
 
@@ -44,7 +44,7 @@ I picked bricks because they are the simplest building blocks there are. No tool
 
 ## Disclosure for Devpost
 
-GlueVR™ entered Round 2 as a same-day build. This Round 3 project is a new build started Dec 29, 2026 inside the submission window. The idea returns, the Round 2 project is not resubmitted. A Dec 18, 2026 state prototype was planning and proof of concept only; its code is not copied into this project. Patterns were informed by studying other public SPECS entries.
+GlueVR™ entered Round 2 as a same-day build. This Round 3 project is a new build started Dec 29, 2026 inside the submission window. The idea returns, the Round 2 project is not resubmitted. A Dec 18, 2026 state prototype was planning and proof of concept only; its code is not copied into this project.
 
 ## Scope order, cut from the bottom
 

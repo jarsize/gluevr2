@@ -78,7 +78,7 @@ export function canPlace(build, state, corrected) {
 }
 
 // Undo and restart: a wrong pinch or a knocked-over build should
-// never end the session. Winners kept one loop forgiving.
+// never end the session. One loop, kept forgiving.
 export function undoPlace(state) {
   if (state.placedPieceIds.length === 0) return state;
   return {

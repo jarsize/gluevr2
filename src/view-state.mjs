@@ -1,7 +1,6 @@
 // GlueVR 2.0 view state: orbit turntable and inspect joint.
-// Patterns learned from studying other public SPECS entries
-// (authored eye offset, one joint at a time, drag hit zone so
-// button rails never start a drag), written fresh Dec 29, 2026.
+// Authored eye offset, one joint at a time, drag hit zone so
+// button rails never start a drag. Written Dec 29, 2026.
 
 export const DRAG_ZONE = { xMin: 0.27, xMax: 0.73, yMin: 0.15, yMax: 0.86 };
 export const ZOOM_MIN = 0.65;

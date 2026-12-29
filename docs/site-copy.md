@@ -1,8 +1,7 @@
 # gluevr.com cut-down copy
 
-Shazan's feedback, taken straight: the old page looked generated,
-rainbow, no real work behind it. This version is short, plain,
-and shows the work. Real UI video at the top, no stock glow.
+The old page looked generated. This version is short, plain,
+and shows the work. Real UI video at the top.
 
 ## Page
 
