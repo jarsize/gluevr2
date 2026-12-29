@@ -96,3 +96,34 @@ test("inspect aims at the authored joint and restores the exact view", () => {
     { yaw: 33, pitch: 12, zoom: 0.9 },
   );
 });
+
+import {
+  undoPlace, restartGuide, pickerSummary, remainingPieces,
+  accessiblePieceName, progressDots,
+} from "../src/guide-state.mjs";
+
+test("undo and restart forgive a wrong pinch", () => {
+  const rocket = getBuild("rocket");
+  let s = placePiece(createGuide(rocket), "rocket-1");
+  s = undoPlace(s);
+  assert.equal(s.stepIndex, 0);
+  assert.equal(restartGuide(rocket).placedPieceIds.length, 0);
+});
+
+test("picker shows resume badges from saved progress", () => {
+  const rocket = getBuild("rocket");
+  let s = createGuide(rocket);
+  s = placePiece(s, "rocket-1");
+  s = placePiece(s, "rocket-2");
+  const picker = pickerSummary(BUILDS, { rocket: s });
+  assert.equal(picker.find((p) => p.id === "rocket").badge, "Resume at step 3 of 6");
+  assert.equal(picker.find((p) => p.id === "house").badge, "Not started");
+});
+
+test("remaining tray groups pieces and names never rely on color alone", () => {
+  const car = getBuild("car");
+  const tray = remainingPieces(car, createGuide(car));
+  assert.equal(tray.find((t) => t.piece === "black 1x1 wheel").count, 4);
+  assert.equal(accessiblePieceName(car.steps[5]), "blue, 2x3, cabin");
+  assert.deepEqual(progressDots(createGuide(car)).slice(0, 2), ["current", "todo"]);
+});
