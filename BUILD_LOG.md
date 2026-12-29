@@ -7,3 +7,10 @@
 - Maker note written in John's words and approved.
 - Fresh repo started. Scope order: saved progress first, inspect joint second, orbit third, one fix-it step, Car and Bridge only if time allows.
 - Next: create the Lens Studio project through CLAD, wire saved progress, first dated screenshot.
+
+## Dec 29, 2026, later
+
+- Studied patterns from other public SPECS entries and wrote them fresh: authored eye offset and mating sentence per joint, one joint at a time on Inspect, drag hit zone so button rails never rotate the model, current piece glows until Placed.
+- All four builds authored: Rocket, House, Car, Bridge. Six steps each, one fix-it step each where a wrong seat is shown, spotted, and corrected before Placed counts.
+- Orbit turntable with Turn 45 and capped zoom, inspect with exact prior-view restore, step card text, fix-it gating. 9 tests passing.
+- Next: Lens Studio project through CLAD, scene reads this state, first dated screenshot.

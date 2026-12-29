@@ -46,3 +46,33 @@ export function parseProgress(text) {
     return null;
   }
 }
+
+// Step card beside the baseplate: what to place, in one glance.
+// The current piece glows in the scene until Placed, so eyes go
+// from card to ghost brick to real brick without hunting.
+export function stepCard(build, state) {
+  if (state.finished) {
+    return { title: `${build.name} complete`, body: "Nice build. Pick another, or build it again.", glowPiece: null };
+  }
+  const s = build.steps[state.stepIndex];
+  return {
+    title: `Step ${state.stepIndex + 1} of ${state.totalSteps}`,
+    body: `Place the ${s.color} ${s.size} ${s.piece}. ${s.mating}`,
+    glowPiece: `${build.id}-${state.stepIndex + 1}`,
+    fixIt: s.fixIt ?? null,
+  };
+}
+
+// Fix-it flow: the wrong seat is shown first, then spotted, then
+// corrected. Placed only counts after the correction, so the
+// payoff moment cannot be skipped by a stray pinch.
+export function fixItPhase(build, state, corrected) {
+  const s = build.steps[state.stepIndex];
+  if (!s || !s.fixIt) return "none";
+  return corrected ? "corrected" : "wrong-seat-shown";
+}
+
+export function canPlace(build, state, corrected) {
+  if (state.finished) return false;
+  return fixItPhase(build, state, corrected) !== "wrong-seat-shown";
+}
